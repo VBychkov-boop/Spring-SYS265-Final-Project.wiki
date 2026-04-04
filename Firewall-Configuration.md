@@ -16,6 +16,5 @@ Got a result of this:
 <img width="987" height="321" alt="image" src="https://github.com/user-attachments/assets/99c73426-f92f-4f50-9345-60f71845f1c6" />
 
 
-*Unfin.*
 
 
