@@ -5,6 +5,7 @@ Welcome to the Spring-SYS265-Final-Project wiki! Below is a link of all of our d
 [Firewall Config](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Firewall-Configuration)
 
 [Domain Setup](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Domain-Setup)
+
 [Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/PlantUML-Editor)
 
 [Milestone 1 (Unfin)](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Milestone-1)
