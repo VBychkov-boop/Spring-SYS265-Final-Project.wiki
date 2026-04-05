@@ -17,7 +17,7 @@ Got a result of this:
 
 setup the WAN upstream gateway
 
-<img width="1344" height="437" alt="image" src="https://github.com/user-attachments/assets/d5260452-2500-4228-93e5-bdc29b2a9e75" />
+<img width="1500" height="437" alt="image" src="https://github.com/user-attachments/assets/d5260452-2500-4228-93e5-bdc29b2a9e75" />
 
 
 
