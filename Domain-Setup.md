@@ -1,0 +1,1 @@
+To setup domain we took these steps
