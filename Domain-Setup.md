@@ -9,3 +9,9 @@ Now we go onto our mgmt01
 - Go to the tab 'Local Server' then click on 'Work Group' Then change it to domain and enter the domain name. You will then have to login to a domain admin.
 
 - Click on 'Manage' then 'Add Server' When you click find servers the DC should come up then you can add it to the mgmt allowing you to manage it after downloading the features 'Remote Server Administrative Tools'
+
+Connecting Workstations
+
+-Go into settings and go to 'Access Work or School' then click connect
+
+-Go through menu until you get connect to local domain then input the name of the domain (When prompted login to domain user or admin to join)
