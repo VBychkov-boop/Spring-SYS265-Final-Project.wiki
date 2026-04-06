@@ -11,7 +11,7 @@ Welcome to the our Spring 2025 SYS 265 Final project. This project was done by V
 
 [Firewall configuration](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Firewall-Configuration)
 
-[Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/PlantUML-Editor)
+[Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Network-Diagram)
 
 [RVTM](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RVTM)
 
