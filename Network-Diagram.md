@@ -13,6 +13,7 @@ nwdiag {
     address = "172.16.1.x/24"
     pfSense_Firewall [address = "172.16.1.2"]
     DC01_Server2019Core_ADDS_DNS [address = "172.16.1.12"]
+    DC02_Server2019Core_ADDS_DNS [address = "172.16.1.13"]
     MGMT_Server2019GUI [address = "172.16.1.14"]
     W01_Windows10 [address = "172.16.1.100"]
     W02_Windows10 [address = "172.16.1.145"]
@@ -21,5 +22,5 @@ nwdiag {
 @enduml
 ```
 
-<img width="848" height="269" alt="image" src="https://github.com/user-attachments/assets/8e1a7d09-9363-49df-b1be-ceaa011abed7" />
+<img width="1107" height="269" alt="image" src="https://github.com/user-attachments/assets/273f1b33-63ea-4c8f-a904-b9868c018e76" />
 
