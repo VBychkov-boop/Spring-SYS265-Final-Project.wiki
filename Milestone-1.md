@@ -8,7 +8,8 @@ Welcome to the our Spring 2025 SYS 265 Final project. This project was done by V
 
 
 # Milestone 1 Documentation
-
+## Video!
+https://www.youtube.com/watch?v=0xCcqbxy7KA
 [Firewall configuration](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Firewall-Configuration)
 
 [Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Network-Diagram)
