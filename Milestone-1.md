@@ -17,6 +17,8 @@ Welcome to the our Spring 2025 SYS 265 Final project. This project was done by V
 
 [Domain Setup](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Domain-Setup)
 
+[Domain Setup](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Redundancy)
+
 | Computer| LAN IP |
 |------|-----------------|
 | FW1 |  172.16.1.2|  
