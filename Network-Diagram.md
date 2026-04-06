@@ -15,6 +15,7 @@ nwdiag {
     DC01_Server2019Core_ADDS_DNS [address = "172.16.1.12"]
     MGMT_Server2019GUI [address = "172.16.1.14"]
     W01_Windows10 [address = "172.16.1.100"]
+    W02_Windows10 [address = "172.16.1.145"]
   }
 }
 @enduml
