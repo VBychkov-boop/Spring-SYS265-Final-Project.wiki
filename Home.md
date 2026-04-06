@@ -8,6 +8,6 @@ Welcome to the Spring-SYS265-Final-Project wiki! Below is a link of all of our d
 
 - [Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/PlantUML-Editor)
 
-- [RVTM]
+- [RVTM](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RVTM)
 
 - [Milestone 1 (Unfin)](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Milestone-1)
