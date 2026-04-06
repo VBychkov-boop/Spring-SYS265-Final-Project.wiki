@@ -12,6 +12,6 @@ Now we go onto our mgmt01
 
 Connecting Workstations
 
--Go into settings and go to 'Access Work or School' then click connect
+- Go into settings and go to 'Access Work or School' then click connect
 
--Go through menu until you get connect to local domain then input the name of the domain (When prompted login to domain user or admin to join)
+- Go through menu until you get connect to local domain then input the name of the domain (When prompted login to domain user or admin to join)
