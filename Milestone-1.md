@@ -17,4 +17,9 @@ Welcome to the our Spring 2025 SYS 265 Final project. This project was done by V
 
 [Domain Setup](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Domain-Setup)
 
-
+| Computer| LAN IP | How to Test |
+|------|-----------------|-------------|
+| FW1 |  172.16.1.2|  
+|  MGMT1| 172.16.1.14 |
+| W1 | 172.16.1.100 |
+| W2 | 172.16.1.145 |
