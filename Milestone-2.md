@@ -11,4 +11,12 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [Updated Network Diagram](will be updated lalala) 
 
-[Updated RTVM](will be updated lalalqa
+[Updated RTVM](will be updated lalalq)
+
+
+| Computer| LAN IP |
+|------|-----------------|
+| MGMT02 |  lala|  
+|  DHCP01| lala |
+| DHCP02 | lala|
+| lala  | lala|
