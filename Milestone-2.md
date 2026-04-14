@@ -16,7 +16,7 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 | Computer| LAN IP |
 |------|-----------------|
-| MGMT02 |  lala|  
-|  DHCP01| lala |
-| DHCP02 | lala|
-| lala  | lala|
+| MGMT02 | 172.16.1.99 |  
+|  DHCP01| 172.16.1.10 |
+| DHCP02 | 172.16.1.11|
+| Util | 172.16.1.15|
