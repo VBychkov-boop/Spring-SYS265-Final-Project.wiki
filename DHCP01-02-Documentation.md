@@ -1,0 +1,24 @@
+### DHCP01 Setup 
+
+* Create a new user as usual from the default champuser 
+
+
+* Make a new config file for the Network
+
+<img width="546" height="217" alt="image" src="https://github.com/user-attachments/assets/bf158dbb-fabf-4a8f-9cac-9ba95b3032ee" />
+
+## Essential Ubuntu Domain information
+
+* Run `sudo apt update`
+
+* Run `sudo apt install realmd sssd sssd-tools adcli libnss-sss libpam-sss`
+
+* When that downloads, this should be your go to for domain joining. After that, you should discover the Domain.
+
+* `sudo realm discover GroupB1.local` 
+
+* After this command works successfully, run `sudo realm join -U Administrator GroupB1.local`
+
+After this, confirm with `realm list`
+
+<img width="308" height="234" alt="image" src="https://github.com/user-attachments/assets/9a2404bd-0126-4569-92d5-8bf783df5798" />
