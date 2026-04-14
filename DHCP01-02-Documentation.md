@@ -3,6 +3,12 @@
 * Create a new user as usual from the default champuser 
 
 
+* Enter /etc/systemd/resolved.conf
+
+<img width="1032" height="570" alt="image" src="https://github.com/user-attachments/assets/0860585a-e8d5-498c-8d18-f982b8954829" />
+
+Change and tag out the DNS and domain
+
 * Make a new config file for the Network
 
 <img width="546" height="217" alt="image" src="https://github.com/user-attachments/assets/bf158dbb-fabf-4a8f-9cac-9ba95b3032ee" />
