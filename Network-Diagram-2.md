@@ -24,3 +24,5 @@ nwdiag {
 @enduml
 @enduml
 ```
+
+<img width="1678" height="269" alt="image" src="https://github.com/user-attachments/assets/623f6a62-5729-4f06-8d6f-9797b342273f" />
