@@ -23,7 +23,7 @@ Change and tag out the DNS and domain
 
 * `sudo realm discover GroupB1.local` 
 
-* After this command works successfully, run `sudo realm join -U Administrator GroupB1.local`
+* After this command works successfully, run `sudo realm join -U Admin GroupB1.local`
 
 After this, confirm with `realm list`
 
