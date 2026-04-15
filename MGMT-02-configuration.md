@@ -20,7 +20,7 @@ Change and tag out the DNS and domain
 
 * Run `sudo apt install realmd sssd sssd-tools adcli libnss-sss libpam-sss`
 
-* When that downloads, this should be your go to for domain joining. After that, you should discover the Domain.
+* When that downloads, this should mean you're ready to join the domain. After that, you should discover the Domain.
 
 * `sudo realm discover GroupB1.local` 
 
