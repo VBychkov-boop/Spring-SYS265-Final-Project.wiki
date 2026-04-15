@@ -19,7 +19,7 @@ https://www.youtube.com/watch?v=0xCcqbxy7KA
 
 [Domain Setup](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Domain-Setup)
 
-[Redundancy](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Redundancy)
+[Redundancy](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/AD-DC-and-DNS-Redundancy)
 
 | Computer| LAN IP |
 |------|-----------------|
