@@ -11,7 +11,7 @@ Change and tag out the DNS and domain
 
 * Make a new config file for the Network
 
-<img width="546" height="217" alt="image" src="https://github.com/user-attachments/assets/bf158dbb-fabf-4a8f-9cac-9ba95b3032ee" />
+<img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-15%20151952.png" />
 
 ## Essential Ubuntu Domain information
 
