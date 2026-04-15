@@ -4,17 +4,18 @@
 
 * Create a new sudo user from the default champuser 
 
-* Enter /etc/systemd/resolved.conf
-
-<img width="1032" height="570" alt="image" src="https://github.com/user-attachments/assets/0860585a-e8d5-498c-8d18-f982b8954829" />
-
-Change and tag out the DNS and domain
-
 * Make a new config file for the Network
 
 <img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-15%20151952.png" />
 
-### Connecting to the Domain
+### Joining to the Domain
+
+* Enter /etc/systemd/resolved.conf
+
+<img width="1032" height="570" alt="image" src="https://github.com/user-attachments/assets/0860585a-e8d5-498c-8d18-f982b8954829" />
+
+* Change and tag out the DNS and domain
+
 
 * Run `sudo apt update`
 
