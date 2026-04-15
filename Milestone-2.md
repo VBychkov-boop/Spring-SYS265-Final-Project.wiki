@@ -8,9 +8,9 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [Ansible Controller + Nodes](will be updated lalala)
 
-[MGMT02 Configuration](will be updated lalala)
+[MGMT02 Configuration](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/MGMT-02-Setup)
 
-[Joining Util to Domain]
+[Joining Util to Domain]()
 
 [Updated Network Diagram](will be updated lalala) 
 
