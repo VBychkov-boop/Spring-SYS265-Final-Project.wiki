@@ -1,6 +1,6 @@
-### Util Setup 
+## Util Setup 
 
-## Initial Domain Setup
+### Initial Domain Setup
 
 * Create a new sudo user from the default champuser 
 
@@ -14,7 +14,7 @@ Change and tag out the DNS and domain
 
 <img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-15%20151952.png" />
 
-## Connecting to the Domain
+### Connecting to the Domain
 
 * Run `sudo apt update`
 
