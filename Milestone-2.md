@@ -14,7 +14,7 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [Updated Network Diagram](will be updated lalala) 
 
-[Updated RTVM](will be updated lalalq)
+[Updated RTVM](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RVTM)
 
 
 | Computer| LAN IP |
