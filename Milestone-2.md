@@ -10,7 +10,7 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [MGMT02 Configuration](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/MGMT-02-Setup)
 
-[Joining Util to Domain]()
+[Joining Util to Domain](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Util-Setup)
 
 [Updated Network Diagram](will be updated lalala) 
 
