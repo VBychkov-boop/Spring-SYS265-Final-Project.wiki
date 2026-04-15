@@ -1,7 +1,8 @@
 ### Util Setup 
 
-* Create a new user as usual from the default champuser 
+## Initial Domain Setup
 
+* Create a new sudo user from the default champuser 
 
 * Enter /etc/systemd/resolved.conf
 
