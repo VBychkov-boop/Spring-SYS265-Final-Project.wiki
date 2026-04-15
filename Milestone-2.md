@@ -6,7 +6,7 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [Redundant Linux DHCP](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Redundant-Linux-DHCP)
 
-[Ansible Controller + Nodes](will be updated lalala)
+[Ansible Controller + Nodes](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Setting-up-Ansible)
 
 [MGMT02 Configuration](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/MGMT-02-configuration)
 
