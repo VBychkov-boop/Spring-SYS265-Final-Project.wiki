@@ -2,7 +2,7 @@ Welcome to milestone 2 of our project.
 
 Within this milestone, we focused on setting up the redundant Linux DHCP servers, Ansible controllers and nodes, MGMT02 configuration, as well as updating our Network Diagram and updating RTVM. 
 
-
+[Setting up DHCP01 & 02] ()
 [Redundant Linux DHCP](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Redundant-Linux-DHCP)
 
 [Ansible Controller + Nodes](will be updated lalala)
