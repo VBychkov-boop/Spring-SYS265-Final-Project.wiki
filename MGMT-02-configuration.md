@@ -14,7 +14,7 @@
 
 <img width="1032" height="570" alt="image" src="https://github.com/user-attachments/assets/0860585a-e8d5-498c-8d18-f982b8954829" />
 
-Inside the file, Change and tag out the DNS and domain variables
+* Inside the file, Change and tag out the DNS and domain variables
 
 * Run `sudo apt update`
 
