@@ -6,7 +6,7 @@
 
 Change and tag out the DNS and domain
 
-* Make a new config file for the Network
+* Make a new config file for the Network using Netplan
 
 <img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Mgmt02-1%20Screenshot.png" />
 
