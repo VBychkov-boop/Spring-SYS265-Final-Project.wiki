@@ -10,6 +10,8 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [MGMT02 Configuration](will be updated lalala)
 
+[Joining Util to Domain]
+
 [Updated Network Diagram](will be updated lalala) 
 
 [Updated RTVM](will be updated lalalq)
