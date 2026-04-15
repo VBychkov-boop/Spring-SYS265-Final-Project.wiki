@@ -15,7 +15,3 @@ The creation of the Redundant AD DC server was largely comprised of two importan
 The creation of the redundant DNS follows the creation of the redundant AD DC; there is only one major step and that is the installation of the DNS service onto the dc02 Server. 
 
 - use the add roles and features function to add the DNS role. Once this installation is complete check the yellow flag at the top of the screen and enable the DNS, set the DSRM Password and set it to copy the main DNS server.
-
-### DHCP:
-
-- *To be implemented*
