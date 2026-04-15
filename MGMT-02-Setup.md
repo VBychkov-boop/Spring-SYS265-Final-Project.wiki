@@ -2,13 +2,28 @@
 
 * Create a new user as usual from the default champuser 
 
+* Enter /etc/systemd/resolved.conf
+
+<img width="1032" height="570" alt="image" src="https://github.com/user-attachments/assets/0860585a-e8d5-498c-8d18-f982b8954829" />
+
+Change and tag out the DNS and domain
 
 * Make a new config file for the Network
 
-
+<img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Mgmt02-1%20Screenshot.png" />
 
 ## Essential Ubuntu Domain information
 
 * Run `sudo apt update`
 
 * Run `sudo apt install realmd sssd sssd-tools adcli libnss-sss libpam-sss`
+
+* When that downloads, this should be your go to for domain joining. After that, you should discover the Domain.
+
+* `sudo realm discover GroupB1.local` 
+
+* After this command works successfully, run `sudo realm join -U Admin GroupB1.local`
+
+After this, confirm with `realm list`
+
+<img width="308" height="234" alt="image" src="https://github.com/user-attachments/assets/9a2404bd-0126-4569-92d5-8bf783df5798" />
