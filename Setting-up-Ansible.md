@@ -88,5 +88,74 @@ sudo ssh-copy-id -i /home/bladmin/.ssh/id_ed25519.pub bladmin@util
 ```
 
 
+## Install Ansible on mgmt02
+
+```bash
+sudo apt update
+sudo apt install ansible -y
+```
+
+* Create Ansible directory and inventory
+
+```bash
+sudo mkdir -p /etc/ansible
+sudo nano /etc/ansible/hosts
+```
+
+## Making Ansible inventory file
+
+```bash
+[linux]
+dhcp01
+dhcp02
+util ansible_user=gooperuser
+
+[windows]
+dc01
+dc02
+mgmt01
+w1
+w2
+
+[windows:vars]
+ansible_user=administrator
+ansible_password=YourPasswordHere
+ansible_connection=winrm
+ansible_winrm_transport=basic
+ansible_port=5985
+ansible_winrm_server_cert_validation=ignore
+```
 
 
+Fix the Directory permissions
+
+```bash
+export HOME=/home/bladmin
+mkdir -p /home/bladmin/.ansible/tmp
+chmod 755 /home/bladmin/.ansible
+chmod 755 /home/bladmin/.ansible/tmp
+```
+
+## Testing connectivity
+
+```ansible linux -m ping -u bladmin```
+
+Should get successful ping and pong responses
+
+### WinRM Setup for Windows Nodes
+
+On each WIndows Machine, run in powershell
+
+```Powershell
+winrm quickconfig -y
+Enable-PSRemoting -Force
+winrm set winrm/config/service/auth '@{Basic="true"}'
+winrm set winrm/config/service '@{AllowUnencrypted="true"}'
+```
+
+Oh mgmt02, install required Python module
+
+```bash
+sudo apt install python3-pip -y
+pip3 install pywinrm
+```
