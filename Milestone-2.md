@@ -12,7 +12,7 @@ Within this milestone, we focused on setting up the redundant Linux DHCP servers
 
 [Joining Util to Domain](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Joining-Util-to-the-Domain)
 
-[Updated Network Diagram](will be updated lalala) 
+[Updated Network Diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Network-Diagram-2) 
 
 [Updated RTVM](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RVTM)
 
