@@ -4,7 +4,7 @@
 
 * Create a new sudo user from the default champuser 
 
-* Make a new config file for the Network
+* Edit the Netplan config file for the Network.
 
 <img width="546" height="217" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-15%20151952.png" />
 
