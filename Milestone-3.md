@@ -1,4 +1,3 @@
 Welcome to the Milestone 3, and final milestone of this project!
 
-
-lalalalalal more info here incoming,
+[Ansible Playbooks](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Ansible-Playbook)
