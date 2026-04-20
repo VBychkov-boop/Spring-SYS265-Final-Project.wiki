@@ -90,3 +90,24 @@ Continue to run as normal
         state: present
         enabled: yes
 ```
+
+
+## Testing
+
+## Testing b1local (Linux)
+
+``ssh b1local@dhcp01``
+
+Login with credentials
+
+and it should be successful!
+
+## Testing Windows Domain user
+
+Log into DC01 and Check through powershell:
+
+``Get-ADUser b1domainuser``
+
+And it will pop up successfully
+
+
