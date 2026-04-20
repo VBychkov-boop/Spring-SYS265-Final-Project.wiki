@@ -79,7 +79,7 @@ Continue to run as normal
 
 ``sudo nano /etc/ansible/playbooks/add_windows_users.yml``
 
-``yaml
+```yaml
 - name: Add Windows domain user
   hosts: dc01
   tasks:
@@ -89,5 +89,4 @@ Continue to run as normal
         password: "Password1!"
         state: present
         enabled: yes
-````
-
+```
