@@ -12,7 +12,7 @@
 
 - edit the file to look like this:
 
-<img width="1032" height="570" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013255.png" />
+<img width="258" height="258" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013255.png" />
 
 - Then set the proper permissions for the file: `sudo chmod 440 /etc/sudoers.d/linux-admins`
 
