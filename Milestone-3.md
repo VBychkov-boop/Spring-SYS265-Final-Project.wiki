@@ -5,3 +5,5 @@ Welcome to the Milestone 3, and final milestone of this project!
 [Docker](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Docker)
 
 [Linux Admin group](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Linux-Admins-Sudoer-Group-Setup)
+
+[GPO Wallpaper]
