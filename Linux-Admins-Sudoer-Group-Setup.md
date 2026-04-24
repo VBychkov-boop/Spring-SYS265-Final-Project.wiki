@@ -18,7 +18,7 @@
 
 - Next, edit /etc/sssd/sssd.conf and make sure the following are set:
 
-<img width="1032" height="570" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013632.png" />
+<img width="516" height="285" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013632.png" />
 
 - Restart SSSD after changes: `sudo systemctl restart sssd`
 
