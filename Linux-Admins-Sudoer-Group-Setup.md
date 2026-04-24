@@ -6,11 +6,9 @@
 
 ## Util:
 
-- Configure Sudo for the Linux admins group using the following commands on the Linux device:
+- Configure Sudo for the Linux admins group using the following commands on the Linux device: `sudo visudo -f /etc/sudoers.d/linux-admins`
 
-- `sudo visudo -f /etc/sudoers.d/linux-admins`
-
-- edit the file to look like this:
+- edit the file you enter to look like this:
 
 <img width="1032" height="258" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013255.png" />
 
