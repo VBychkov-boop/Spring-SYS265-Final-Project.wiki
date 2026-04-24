@@ -27,7 +27,7 @@
 | 1 | Redundant AD Infrastructure | DC1, DC2, W1, W2, MGMT1 | Shut down DC1 → log in to W1 with a domain account and open ADUC. Repeat with DC2 shut down instead. Both should work independently |
 | 2 | Redundant DHCP | DHCP1, DHCP2 | Shut down DHCP1 → on W1 run `ipconfig /release` then `ipconfig /renew` → should receive a new IP lease from DHCP2. Repeat with DHCP2 shut down |
 | 3 | Ansible Interactive | MGMT2, DC1, DC2, DFS1, DFS2, UTIL, Linux systems | From MGMT2 run `ansible all -m ping` → all non-Windows, non-firewall systems return pong. Run an ad-hoc command e.g. `ansible all -m command -a "uptime"` against all targets |
-| 4 | Ansible Deploy App to Util | MGMT2, UTIL | From MGMT2 run the Ansible playbook targeting UTIL → application installs without errors. SSH to UTIL and confirm the application is installed and running |
+| 4 | Ansible Deploy App to Util | MGMT2, UTIL | From MGMT2 run the Ansible playbook targeting UTIL → application installs without errors. SSH to UTIL and confirm the application is installed and running. Can check on W01 on http//172/16/1/15:9090|
 | 5 | AD Infrastructure & Domain Join | DC1, DC2, DFS1, DFS2, MGMT1, W1, W2, Linux system | On each Windows machine check System Properties → domain shows as `groupname.local`. On the Linux system run `realm list` or `id <domainuser>` → confirms domain join |
 | 6 | Group Sudo — linux-admins | DC1, Linux system | In ADUC confirm the `linux-admins` security group exists and has members. SSH to the Linux system as a member of `linux-admins` and run `sudo -i` → should get a root shell without errors |
 | 7 | Docker Wiki | UTIL or designated Docker host | Run `docker ps` → wiki container shows as running. Open the wiki URL in a browser → page loads. Confirm it is not WordPress |
