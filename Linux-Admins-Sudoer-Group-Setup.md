@@ -26,4 +26,4 @@
 
 - To test whether the group is working correctly enter the following commands and see if you get the same output:
 
-<img width="516" height="258" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20014000.png" />
+<img width="716" height="258" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20014000.png" />
