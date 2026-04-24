@@ -12,13 +12,13 @@
 
 - edit the file to look like this:
 
-*Insert image later*
+[Linux-Admins Sudoer File configuration](https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013255.png)
 
 - Then set the proper permissions for the file: `sudo chmod 440 /etc/sudoers.d/linux-admins`
 
 - Next, edit /etc/sssd/sssd.conf and make sure the following are set:
 
-*Insert image later*
+[SSSD Configuration](https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013632.png)
 
 - Restart SSSD after changes: `sudo systemctl restart sssd`
 
@@ -26,4 +26,4 @@
 
 - To test whether the group is working correctly enter the following commands and see if you get the same output:
 
-*Insert image later*
+[*Insert image later*](https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20014000.png)
