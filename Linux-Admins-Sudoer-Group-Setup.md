@@ -18,6 +18,7 @@
 
 <img width="516" height="516" alt="image" src="https://github.com/Skirmigle/Picture-Directory/blob/main/Screenshot%202026-04-24%20013632.png" />
 
+
 - Restart SSSD after changes: `sudo systemctl restart sssd`
 
 ## Test:
