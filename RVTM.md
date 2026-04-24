@@ -36,7 +36,5 @@
 | 10 | Profiles and Shares on DFS | DC1, DFS1, DFS2, W1, W2 | Log in to W1 as a domain user → open File Explorer and confirm the home directory maps to the DFS share e.g. `\\groupname.local\users\<username>`. Log in as the same user on W2 → profile and files follow |
 | 11 | Ansible — apt package install | MGMT2, Ubuntu/Debian node | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/apt_install.yml -K` and enter password→ no errors. SSH to the target and run `dpkg -l <packagename>` → package shows as installed |
 | 12 | Ansible — yum package install | MGMT2, CentOS/Rocky node | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/yum_install.yml -K` → no errors. SSH to the target and run `rpm -q <packagename>` → package shows as installed |
-| 13 | Ansible — Linux local user | MGMT2, target Linux node | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/add_linux_user.yml
- -K` → no errors. SSH to the target and run `id <newusername>` → user exists. Confirm SSH or password login works |
-| 14 | Ansible — Windows domain user | MGMT2, DC1 | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/add_windows_user.yml
-` → no errors. Open ADUC on DC1 and confirm the new user account exists. Log in to W1 or W2 with the new domain account → login succeeds |
+| 13 | Ansible — Linux local user | MGMT2, target Linux node | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/add_linux_user.yml-K` → no errors. SSH to the target and run `id <newusername>` → user exists. Confirm SSH or password login works |
+| 14 | Ansible — Windows domain user | MGMT2, DC1 | Run the Ansible playbook `ansible-playbook /etc/ansible/playbooks/add_windows_user.yml` → no errors. Open ADUC on DC1 and confirm the new user account exists. Log in to W1 or W2 with the new domain account → login succeeds |
