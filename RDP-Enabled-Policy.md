@@ -12,15 +12,10 @@ Computer Configuration
 
 ```
   └── Policies
-
         └── Administrative Templates
-
               └── Windows Components
-
                     └── Remote Desktop Services
-
                           └── Remote Desktop Session Host
-
                                 └── Connections
 ```
 - Set "Allow users to connect remotely using Remote Desktop Services" → Enabled
