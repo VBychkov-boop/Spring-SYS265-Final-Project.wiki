@@ -58,7 +58,7 @@ Computer Configuration
 
 ## W01 && W02
 
-- Once the GPO is configured properly, navigate to the w01 and w02 devices and execute the `gpupdate /force` command to enforce the new policy and use `gpresult /r` to confirm it was successful.
+- Once the GPO is configured properly, navigate to the w01 and w02 devices and execute the `gpupdate /force` command to enforce the new policy and use `gpresult /r` to confirm it was successful (You may additionally need to restart the device).
 
 - You should now be able to remote to both devices, to do so search for "Remote Desktop Connection" in the workstation search function. Once open enter either the IP address or Hostname of the remote device, this should prompt a user authentication panel. Use the panel to enter the credentials of a remote desktop user and the remote connection should activate successfully.
 
