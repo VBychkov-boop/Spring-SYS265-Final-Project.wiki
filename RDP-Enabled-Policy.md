@@ -25,13 +25,9 @@ Computer Configuration
 
 ```
   └── Policies
-
         └── Windows Settings
-
               └── Security Settings
-
                     └── Windows Defender Firewall with Advanced Security
-
                           └── Inbound Rules
 ```
 - Right-click Inbound Rules → New Rule
@@ -42,9 +38,7 @@ Computer Configuration
 
 ```
   └── Preferences
-
         └── Control Panel Settings
-
               └── Local Users and Groups
 ```
 - New → Local Group
