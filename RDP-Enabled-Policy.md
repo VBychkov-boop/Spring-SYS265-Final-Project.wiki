@@ -9,21 +9,32 @@
 - Edit the GPOs settings to set the following controls:
 
 Computer Configuration
+
   └── Policies
+
         └── Administrative Templates
+
               └── Windows Components
+
                     └── Remote Desktop Services
+
                           └── Remote Desktop Session Host
+
                                 └── Connections
 
 - Set "Allow users to connect remotely using Remote Desktop Services" → Enabled
 - Set "Require user authentication for remote connections by using Network Level Authentication" → Enabled
 
 Computer Configuration
+
   └── Policies
+
         └── Windows Settings
+
               └── Security Settings
+
                     └── Windows Defender Firewall with Advanced Security
+
                           └── Inbound Rules
 
 - Right-click Inbound Rules → New Rule
@@ -31,8 +42,10 @@ Computer Configuration
 - Check "Remote Desktop (TCP-In)" → Allow the connection
 
 Computer Configuration
+
   └── Preferences
         └── Control Panel Settings
+
               └── Local Users and Groups
 
 - New → Local Group
