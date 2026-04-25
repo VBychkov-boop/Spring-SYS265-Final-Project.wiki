@@ -10,7 +10,7 @@
 
 Computer Configuration
 
-
+```
   └── Policies
 
         └── Administrative Templates
@@ -22,7 +22,7 @@ Computer Configuration
                           └── Remote Desktop Session Host
 
                                 └── Connections
-
+```
 - Set "Allow users to connect remotely using Remote Desktop Services" → Enabled
 - Set "Require user authentication for remote connections by using Network Level Authentication" → Enabled
 
