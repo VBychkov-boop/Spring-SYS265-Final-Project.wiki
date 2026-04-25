@@ -28,7 +28,7 @@ Computer Configuration
 
 Computer Configuration
 
-
+```
   └── Policies
 
         └── Windows Settings
@@ -38,20 +38,20 @@ Computer Configuration
                     └── Windows Defender Firewall with Advanced Security
 
                           └── Inbound Rules
-
+```
 - Right-click Inbound Rules → New Rule
 - Choose Predefined → Select "Remote Desktop"
 - Check "Remote Desktop (TCP-In)" → Allow the connection
 
 Computer Configuration
 
-
+```
   └── Preferences
 
         └── Control Panel Settings
 
               └── Local Users and Groups
-
+```
 - New → Local Group
 - Group name: `Remote Desktop Users (built-in)`
 - Add the desired domain users or groups
