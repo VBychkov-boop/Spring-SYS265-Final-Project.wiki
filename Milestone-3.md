@@ -11,3 +11,5 @@ Welcome to the Milestone 3, and final milestone of this project!
 [RDP Enabled Policy](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RDP-Enabled-Policy)
 
 [RVTM](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/RVTM)
+
+[Network diagram](https://github.com/VBychkov-boop/Spring-SYS265-Final-Project/wiki/Network-diagram-3)
